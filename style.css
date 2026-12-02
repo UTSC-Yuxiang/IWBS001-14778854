@@ -1,0 +1,282 @@
+/* The Corner Cafe - simple shared page styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #49352d;
+    background-color: #fff8f1;
+    line-height: 1.6;
+}
+
+.site-header {
+    background-color: #704936;
+    color: #fffaf4;
+    padding: 28px 20px 24px;
+    text-align: center;
+}
+
+.header-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.brand {
+    display: inline-block;
+    color: #fffaf4;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2rem;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 0.03em;
+}
+
+.tagline {
+    margin: 4px 0 0;
+    color: #ffe5c5;
+    font-size: 0.95rem;
+}
+
+.site-nav {
+    background-color: #f5c5c5;
+    border-bottom: 4px solid #f2a15b;
+}
+
+.nav-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 16px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.site-nav a {
+    display: block;
+    padding: 14px 20px;
+    color: #56382e;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.site-nav a:hover,
+.site-nav a:focus {
+    background-color: #ffe6a8;
+}
+
+.site-nav a.active {
+    background-color: #f2a15b;
+    color: #3f2a23;
+}
+
+.main-content {
+    width: min(100% - 40px, 1000px);
+    min-height: 490px;
+    margin: 42px auto 56px;
+}
+
+.page-heading {
+    padding: 30px 24px 26px;
+    text-align: center;
+    background-color: #fff0d2;
+    border-radius: 14px;
+    border: 1px solid #f3dfc5;
+}
+
+.eyebrow {
+    margin: 0 0 6px;
+    color: #bd7045;
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 0.16em;
+}
+
+h1 {
+    margin: 0;
+    color: #704936;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 5vw, 2.8rem);
+}
+
+.intro {
+    margin: 10px 0 0;
+    color: #72594c;
+}
+
+.content-placeholder {
+    min-height: 230px;
+    margin-top: 28px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fffdf9;
+    border: 2px dashed #e8b4a7;
+    border-radius: 14px;
+}
+
+.placeholder-label {
+    color: #b58b79;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 0.14em;
+}
+
+.site-footer {
+    padding: 22px 20px;
+    background-color: #704936;
+    color: #fffaf4;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 3px 0;
+}
+
+.site-footer span {
+    color: #ffe0a1;
+}
+
+.copyright {
+    color: #f4d8c8;
+    font-size: 0.85rem;
+}
+/*用media排版 在最大600px大小的屏幕上用另一个排版*/
+@media (max-width: 600px) {
+    .brand {
+        font-size: 1.65rem;
+    }
+
+    .nav-inner {
+        padding: 5px 8px;
+    }
+
+    .site-nav a {
+        padding: 10px 12px;
+        font-size: 0.9rem;
+    }
+
+    .main-content {
+        width: min(100% - 24px, 1000px);
+        margin-top: 24px;
+    }
+
+    .page-heading {
+        padding: 24px 16px;
+    }
+}
+/* Weekly Specials Section */
+
+.specials-content {
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.specials-content h2 {
+    color: #704936;
+    margin-bottom: 15px;
+}
+
+.specials-list {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+/* Individual special cards */
+
+.special-card {
+    background-color: #fff0d2;
+    border: 2px solid #f2a15b;
+    border-radius: 12px;
+    padding: 25px;
+    flex: 1;
+}
+
+.special-card h3 {
+    color: #704936;
+}
+
+.special-price {
+    color: #d66b32;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.special-note {
+    margin-top: 30px;
+    color: #704936;
+    font-weight: bold;
+}
+
+/* Mobile screen */
+
+@media (max-width: 600px) {
+    .specials-list {
+        flex-direction: column;
+    }
+}
+/* Coffee Images */
+
+.coffee-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.coffee-item {
+    flex: 1;
+    text-align: center;
+    background-color: #fff0d2;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.coffee-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.coffee-item h4 {
+    color: #704936;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+    .coffee-container {
+        flex-direction: column;
+    }
+}
+/* Home Page Image */
+
+.home-image {
+    text-align: center;
+    padding: 20px;
+}
+
+.home-image img {
+    width: 80%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 15px;
+    display: block;
+    margin: auto;
+}
+
+/* Mobile Screen */
+
+@media (max-width: 600px) {
+    .home-image img {
+        width: 100%;
+        height: auto;
+    }
+}
