@@ -264,17 +264,19 @@ h1 {
 }
 
 .home-image img {
-    width: 100%;
-    max-width: 800px;
-    height: 350px;
-    object-fit: cover;
+    width: 80%;
+    max-width: 600px;
+    height: auto;
     border-radius: 15px;
+    display: block;
+    margin: auto;
 }
 
 /* Mobile Screen */
 
 @media (max-width: 600px) {
     .home-image img {
-        height: 220px;
+        width: 100%;
+        height: auto;
     }
 }
