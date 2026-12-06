@@ -1,74 +1,69 @@
-/* The Corner Cafe - simple shared page styling */
+/* The Corner Cafe */
 
 * {
-    box-sizing: border-box;
+    box-sizing: border-box; /* 元素宽度包含内边距和边框 */
 }
 
 body {
-    margin: 0;
-    font-family: Arial, Helvetica, sans-serif;
-    color: #49352d;
-    background-color: #fff8f1;
-    line-height: 1.6;
+    margin: 0;/* 删除浏览器默认的外边距 */
+    font-family: Arial, Helvetica, sans-serif;/* 设置网页默认字体 */
+    color: #49352d;/* 设置默认文字颜色 */
+    background-color: #fff8f1;/* 设置网页背景颜色 */
+    line-height: 1.6;/* 设置文字行高为字体大小的1.6倍 */
 }
 
 .site-header {
-    background-color: #704936;
-    color: #fffaf4;
-    padding: 28px 20px 24px;
-    text-align: center;
+    background-color: #704936;/* 设置咖啡棕色背景 */
+    color: #fffaf4;/* 设置浅色文字 */
+    padding: 28px 20px 24px;/*内容与边框之间的距离*//* 上28px、左右20px、下24px */
+    text-align: center;/* 文字水平居中 */
 }
 
-.header-inner {
+.header-inner { /* 设置标题内部容器 */
     max-width: 1000px;
-    margin: 0 auto;
+    margin: 0 auto;/* 上下无外边距，左右自动居中 */
 }
 
-.brand {
-    display: inline-block;
-    color: #fffaf4;
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 2rem;
-    font-weight: bold;
-    text-decoration: none;
-    letter-spacing: 0.03em;
+.brand {/* 设置咖啡店名称 */
+    display: inline-block; /* 使用行内块级元素布局 */
+    color: #fffaf4;/* 设置店名文字颜色 */
+    font-family: Georgia, "Times New Roman", serif;/* 设置衬线字体 */
+    font-size: 2rem;/* 字体大小为根字体大小的2倍 */
+    font-weight: bold;/* 文字加粗 */
+    text-decoration: none; /* 删除链接默认下划线 */
+    letter-spacing: 0.03em; /* 增加字符之间的距离 */
 }
 
-.tagline {
-    margin: 4px 0 0;
+.tagline {/* 设置咖啡店宣传语 */
+    margin: 4px 0 0;/* 上方4px，其余外边距为0 */
     color: #ffe5c5;
-    font-size: 0.95rem;
+    font-size: 0.95rem; /* 字体为根字体大小的95% */
 }
 
-.site-nav {
-    background-color: #f5c5c5;
-    border-bottom: 4px solid #f2a15b;
+.site-nav {/* 选择整个导航navigation栏 */
+    background-color: #f5c5c5;/* 设置淡粉色背景 */
+    border-bottom: 4px solid #f2a15b;/* 底部添加4px橙色实线边框 */ /*border	就是元素的边框*/
 }
 
 .nav-inner {
     max-width: 1000px;
     margin: 0 auto;
     padding: 0 16px;
-    display: flex;
+    display: flex; /* 使用Flexbox弹性布局简单来说，它可以帮助你自动排列网页中的元素，而不需要手动计算每个元素的位置 */
     justify-content: center;
     flex-wrap: wrap;
 }
 
-.site-nav a {
+.site-nav a { /* 选择导航栏里面的所有链接 */
     display: block;
-    padding: 14px 20px;
+    padding: 14px 20px; /* 上下14px，左右20px内边距 */
     color: #56382e;
     font-weight: bold;
     text-decoration: none;
     transition: background-color 0.2s ease;
 }
 
-.site-nav a:hover,
-.site-nav a:focus {
-    background-color: #ffe6a8;
-}
-
-.site-nav a.active {
+.site-nav a.active {/* 选择当前所在页面的导航链接 */
     background-color: #f2a15b;
     color: #3f2a23;
 }
@@ -188,7 +183,7 @@ h1 {
     margin-top: 30px;
 }
 
-/* Individual special cards */
+/* Individual special cards *//* 单独的特惠商品卡片 */
 
 .special-card {
     background-color: #fff0d2;
@@ -214,7 +209,7 @@ h1 {
     font-weight: bold;
 }
 
-/* Mobile screen */
+/* 手机屏幕适配 */
 
 @media (max-width: 600px) {
     .specials-list {
@@ -278,5 +273,21 @@ h1 {
     .home-image img {
         width: 100%;
         height: auto;
+    }
+}
+/* Google Maps */
+
+.map-container iframe {
+    width: 100%;
+    height: 350px;
+    border: none;
+    border-radius: 12px;
+}
+
+/* Mobile Screen */
+
+@media (max-width: 600px) {
+    .map-container iframe {
+        height: 250px;
     }
 }
